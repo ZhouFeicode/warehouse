@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+   <title>Warehouse Management System Sign-up</title>
+   <script src="index.js"></script>
+   <link rel="stylesheet" href="index.css">
+</head>
+
+<body id="body1">
+   <div class="header">
+      <div class="warehouse">
+         <a href="index.php"><b>Warehouse Management System</b></a>
+      </div>
+
+      <div class="person">
+         <a href="login.html"><img src="person.png" width="30px" height="30px"></a>
+      </div>
+   </div>
+   <div class="frame">
+      <h1>Warehouse Management System Sign-up</h1>
+      <div class="box">
+         <form id="signform"action="signup.php" method="post">
+            <p>
+               Username:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  <input type="text" name="username" id="username" required>
+            </p>
+            <p>
+               Password:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <input type="password" name="pass2" id="pass2" required>
+            </p>
+            <p>
+               Verify Password: <input type="password" name="password" id="password" required>
+            </p>
+            <input type="submit" name="sign" id="sign" value="Sign up">
+            <a href="login.html">
+               <p>Log in your account</p>
+            </a>
+         </form>
+      </div>
+   </div>
+</body>
+
+</html>

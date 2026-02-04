@@ -1,0 +1,164 @@
+#body1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+        .frame {
+            display: flex;
+            flex-flow: column wrap;
+            width: 100%;
+            background-color: aliceblue;
+            justify-content: center;
+            align-items: center;
+    padding: 10px;
+    
+            .box {
+                background-color: antiquewhite;
+                border: 1px solid white;
+                border-radius: 3px;
+                margin: 20px;
+                padding: 20px;
+                #username,#pass,#pass2,#password{
+                    width:400px;
+                    height: 30px;
+                    border: 1px solid black;
+                    border-radius: 4px;
+                    margin: 10px;
+                }
+                #password{
+                    margin:10px 0;
+                }
+                #sign,#log{
+                    border: none;
+                    border-radius: 5px;
+                    font-family: 'Times New Roman', Times, serif;
+    margin-left: 130px;
+    width: 200px;
+    height: 36px;
+    font-size:20px;
+    background-color: rgb(26, 173, 25);
+                }
+            }
+        }
+    }
+    body{
+        background-color: whitesmoke;
+            display: flex;
+            flex-flow: column wrap;
+            .header{
+                width: 100%;
+                background-color: rgba(255, 182,193 , 0.3);
+                display: flex;
+                flex-flow: row wrap;
+                position: sticky;
+                top: 0;
+               padding: 10px 0;
+        .warehouse{
+            margin: 10px;
+            flex-basis: 95%;
+            font-size: medium;
+            font-family:'Times New Roman', Times, serif;
+            a{
+                text-decoration: none;
+                color: black;
+            }
+        }
+       
+            }
+            .board{
+                background-color: white;
+                width: 100%;
+                display: flex;
+                flex-flow: row wrap;
+                #class{
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    width: 30%;
+                    flex-flow: column wrap;
+                    margin: 10px;
+                    a{
+                        text-decoration: none;
+                        color: black;
+                            }
+    
+                }
+              
+            }
+            select{
+                width: 100px;
+                height: 30px;
+                border: 1px solid lightgrey;
+                border-radius: 2px;
+                background-color: aliceblue;}
+        }
+    .class1{
+        background-color:aliceblue;
+        padding: 10px;
+       input{
+           width:100px;
+            height: 25px;
+            border-radius: 2px;
+            margin: 5px;
+            border: 1px solid lightgrey;
+        }
+        #stock{
+            float: right;
+       background-color: lightgray;
+        }
+        #id,#name,#des{
+            width: 200px;
+        }
+    }
+    #stock{
+        margin: 10px 0;
+    table{
+        width: 100%;
+        border:1px solid rgba(255, 182,193 , 0.3);
+        border-collapse: collapse;
+        #i1,#i2,#i3{
+            border:1px solid lightgrey;
+            width:20%;
+            padding: 10px;
+        }
+        #i4,#i5,#i6{
+            border:1px solid lightgrey;
+            width:10%;
+            padding: 10px;
+            text-align: right;
+        }
+        .even{
+            border:1px solid lightgrey;
+    background-color: white;
+        }
+        .odd{
+            background-color: rgba(255,253,245,0.7);
+        }
+    }
+    }
+    #bin{background-color: rgba(255, 182,193 , 0.3);
+        width: 98%;
+        padding: 10px;
+        position: fixed;
+        bottom: 0;
+        input{
+            width:100px;
+             height: 25px;
+             border-radius: 2px;
+             margin: 5px;
+             border: 1px solid lightgrey;
+         }
+         #stock2{
+             float: right;
+        background-color: lightgray;
+         }
+         #id,#name,#des{
+             width: 200px;
+         }
+    }
+    select{
+        width: 100px;
+        height: 40px;
+        background-color: aliceblue;
+    }
